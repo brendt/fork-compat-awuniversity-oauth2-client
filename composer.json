@@ -8,8 +8,7 @@
     "minimum-stability": "stable",
     "require": {
         "php": ">=7.1",
-        "guzzlehttp/guzzle": ">=6.0",
-        "paragonie/random_compat": "^9.99"
+        "guzzlehttp/guzzle": ">=6.0"
     },
     "require-dev": {
     },
